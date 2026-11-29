@@ -1,0 +1,10 @@
+streamlit
+anthropic
+mcp
+pandas
+requests
+plotly
+altair
+scikit-learn
+statsmodels
+python-dotenv
